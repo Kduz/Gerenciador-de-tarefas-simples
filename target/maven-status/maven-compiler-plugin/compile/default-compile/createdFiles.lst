@@ -1,0 +1,5 @@
+com\kduinc\service\Manager.class
+com\kduinc\Tarefa.class
+com\kduinc\model\Main.class
+com\kduinc\service\ExecuteCommand.class
+com\kduinc\service\Validate.class
